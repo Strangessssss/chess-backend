@@ -1,0 +1,6 @@
+@Chess_beat_HostAddress = http://localhost:5095
+
+GET {{Chess_beat_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
